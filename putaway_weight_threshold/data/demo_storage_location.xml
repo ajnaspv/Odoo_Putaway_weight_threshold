@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<odoo noupdate="1">
+    <record id="demo_storage_location_heavy_rack" model="stock.location">
+        <field name="name">Heavy Rack</field>
+    </record>
+</odoo>
